@@ -1,0 +1,6 @@
+request_id,employee_name,department,manager,vendor,amount,category,receipt_url,submitted_date,status,notes
+EXP-1001,Ava Patel,Operations,Mina Lee,Notion,248.00,Software,https://example.com/receipts/1001,2026-05-01,draft,Annual workspace renewal
+EXP-1002,Jon Bell,Sales,Rami Khan,United Airlines,1320.45,Travel,https://example.com/receipts/1002,2026-05-03,submitted,Customer onsite
+EXP-1003,Sam Rivera,Engineering,Mina Lee,AWS,4718.92,Infrastructure,https://example.com/receipts/1003,2026-05-04,manager_approved,Load test environment
+EXP-1004,Nora Chen,Finance,Eli Stone,Staples,86.12,Office,https://example.com/receipts/1004,2026-05-07,finance_approved,Printer supplies
+EXP-1005,Ivan Moss,Customer Success,Rami Khan,Zoom,199.00,Software,https://example.com/receipts/1005,2026-05-09,rejected,Duplicate subscription
